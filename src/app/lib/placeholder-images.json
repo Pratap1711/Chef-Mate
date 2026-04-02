@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-cooking",
+      "description": "A beautiful spread of fresh ingredients on a kitchen counter",
+      "imageUrl": "https://picsum.photos/seed/chefmate1/1200/600",
+      "imageHint": "fresh ingredients"
+    },
+    {
+      "id": "recipe-card",
+      "description": "A delicious plated dish with garnish",
+      "imageUrl": "https://picsum.photos/seed/chefmate2/600/400",
+      "imageHint": "plated dish"
+    }
+  ]
+}
